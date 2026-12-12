@@ -1,1 +1,3 @@
-
+Autorreparación: terminad a mano una instancia del ASG. Comprobad que Odoo sigue respondiendo y que el ASG lanza otra que pasa a healthy.
+Se eliminón una instancia Odoo, y mientras se estaba creando la nueva entré por el balanceador a Odoo mientras solo había una instancia. Se conectó sin problemas
+y la factura también seguía apareciendo. Al rato apareció Healthy en los grupos de destino.
