@@ -1,7 +1,7 @@
 # Despliegue de Odoo en Alta Disponibilidad (Arquitectura de 3 Capas en AWS)
 
 ## Índice
-- [Fase 1. Análisis, diseño y documentación](#fase-1-análisis-diseño-y-documentación)
+- [Fase 1. Análisis, diseño y documentación](#fase-1-análisis-diseño-y-documentación) (en el README.md)
 - [Fase 2. Capa de red y seguridad](#fase-2-capa-de-red-y-seguridad)
 - [Fase 3. Capa de datos (RDS y EFS) y primera instancia de Odoo](#fase-3-capa-de-datos-rds-y-efs-y-primera-instancia-de-odoo)
 - [Fase 4. Capa de presentación, Auto Scaling y pruebas de alta disponibilidad](#fase-4-capa-de-presentación-auto-scaling-y-pruebas-de-alta-disponibilidad)
