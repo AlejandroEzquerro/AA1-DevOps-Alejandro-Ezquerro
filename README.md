@@ -79,12 +79,12 @@ Una arquitectura de 3 capas es un diseño en la nube que separa el acceso y pres
 
 | Subred | CIDR | Zona | Ruta |
 | :--- | :--- | :--- | :--- |
+| `AA1-DevOps-subnet-public1-us-east-1a` | `10.100.1.0/24` | `us-east-1a` | `local`, Internet Gateway |
+| `AA1-DevOps-subnet-public2-us-east-1b` | `10.100.2.0/24` | `us-east-1b` | `local`, Internet Gateway |
 | `AA1-DevOps-subnet-private1-us-east-1a` | `10.100.3.0/24` | `us-east-1a` | `local`, NAT Gateway |
 | `AA1-DevOps-subnet-private2-us-east-1b` | `10.100.4.0/24` | `us-east-1b` | `local`, NAT Gateway |
 | `AA1-DevOps-subnet-private3-us-east-1a` | `10.100.5.0/24` | `us-east-1a` | `local` |
 | `AA1-DevOps-subnet-private4-us-east-1b` | `10.100.6.0/24` | `us-east-1b` | `local` |
-| `AA1-DevOps-subnet-public1-us-east-1a` | `10.100.1.0/24` | `us-east-1a` | `local`, Internet Gateway |
-| `AA1-DevOps-subnet-public2-us-east-1b` | `10.100.2.0/24` | `us-east-1b` | `local`, Internet Gateway |
 
 ### Grupos de seguridad
 
